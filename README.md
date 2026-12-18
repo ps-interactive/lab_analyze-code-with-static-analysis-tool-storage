@@ -1,1 +1,1 @@
-# lab_analyse-code-with-static-analysis-tool-storage
+# lab_analyze-code-with-static-analysis-tool-storage
